@@ -1,6 +1,6 @@
 ### Hi there, I'm Hafiz Muhammad Waqas! 👋
 
-I'm a final-year **Software Engineering** student and an aspiring **Cloud Data Engineer**. I am passionate about building scalable software solutions using **.NET** and **C#**, while actively expanding my skills in Big Data and Cloud technologies.
+I'm **Software Engineering** student and an aspiring **Cloud Data Engineer**. I am passionate about building scalable software solutions using **.NET** and **C#**, while actively expanding my skills in Big Data and Cloud technologies.
 
 - 🔭 I’m currently working on **Full Stack .NET Applications**
 - 🌱 I’m currently pursuing a **Certification in Cloud Data Engineering** (at SMIT)
